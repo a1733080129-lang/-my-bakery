@@ -1,10 +1,11 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Bakery</title>
+    <title>關於我們 - 幸福烘焙坊</title>
     <script src="js/app.js" defer></script>
     <link
         href="https://fonts.googleapis.com/css2?family=Cabin&family=Herr+Von+Muellerhoff&family=Poiret+One&family=Source+Sans+Pro:wght@700&display=swap"
@@ -15,7 +16,7 @@
 </head>
 
 <body>
-    <!-- HEADER -->
+    <!-- 頁首 -->
     <header>
         <div class="container">
             <nav class="navbar">
@@ -23,101 +24,96 @@
                     <i class="fas fa-bars"></i>
                     <i class="fas fa-times"></i>
                 </div>
-                <a href="index.html" class="logo">Bakery</a>
+                <a href="index.html" class="logo">幸福烘焙坊</a>
                 <ul class="nav-list">
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link">Home</a>
+                        <a href="index.html" class="nav-link">首頁</a>
                     </li>
                     <li class="nav-item">
-                        <a href="about.html" class="nav-link active">About Us</a>
-                    </li>
-                    <li class=" nav-item">
-                        <a href="about.html#reservation" class="nav-link">Reservation</a>
+                        <a href="about.html" class="nav-link active">關於我們</a>
                     </li>
                     <li class="nav-item">
-                        <a href="bakers.html" class="nav-link">Bakers</a>
+                        <a href="about.html#reservation" class="nav-link">預約訂購</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="bakers.html" class="nav-link">烘焙師團隊</a>
                     </li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <!-- HERO SECTION -->
-
+    <!-- 主視覺區域 -->
     <section class="hero small-size-hero" id="hero">
     </section>
 
-    <!-- ABOUT SECTION -->
+    <!-- 品牌故事 -->
     <section class="about">
         <div class="container">
             <div class="row">
                 <div class="description padding-right animate-left">
                     <div class="global-headline">
                         <h2 class="sub-headline">
-                            Read
+                            認識
                         </h2>
-                        <h3 class="headline headline-dark">Our Story</h3>
+                        <h3 class="headline headline-dark">我們的故事</h3>
                         <div class="asterisk"><i class="fas fa-asterisk"></i></div>
                     </div>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Omnis harum, deserunt repellendus culpa
-                        animi minus similique
-                        blanditiis repudiandae nisi, explicabo</p>
-                    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Hic veritatis perferendis molestias
-                        eius velit repellendus</p>
+                    <p>幸福烘焙坊相信，一份美味的麵包，不只是食物，更承載著溫暖與心意。我們從對烘焙的熱愛出發，希望透過每天新鮮製作的麵包與甜點，將簡單的幸福帶進每個人的生活。</p>
+                    <p>從挑選食材、揉製麵團，到烘烤出爐，每一個步驟都用心對待。期待每一次與您的相遇，都能帶來美好的味覺體驗。</p>
                 </div>
                 <div class="image animate-right">
-                    <img class="animate-top" src="images/about-img-2.jpeg" alt="bread">
+                    <img class="animate-top" src="images/about-img-2.jpeg" alt="新鮮烘焙的麵包">
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ABOUT SECTION -->
+    <!-- 麵包的美味 -->
     <section class="about">
         <div class="container">
             <div class="row">
                 <div class="image padding-right margin-bottom animate-left">
-                    <img src="images/about-img-1.jpeg" alt="bread">
+                    <img src="images/about-img-1.jpeg" alt="香氣四溢的手作麵包">
                 </div>
                 <div class="description animate-right">
                     <div class="global-headline">
                         <h2 class="sub-headline">
-                            Bread
+                            新鮮
                         </h2>
-                        <h3 class="headline headline-dark">So Good</h3>
+                        <h3 class="headline headline-dark">每一口都美味</h3>
                         <div class="asterisk"><i class="fas fa-asterisk"></i></div>
                     </div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci voluptatum dolor earum
-                        accusamus suscipit. Officia atque vitae excepturi deserunt nihil?</p>
+                    <p>我們堅持選用優質食材，以細心的製作過程呈現麵包最自然的香氣與口感。無論是早餐、午後點心，還是與家人朋友分享的時光，都希望這份新鮮美味能為您帶來滿滿的幸福。</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- RESERVATION SECTION -->
+    <!-- 預約區域 -->
     <section id="reservation" class="reservation">
         <div class="container">
             <div class="reservation__container">
-                <h4>Book Your Table</h4>
+                <h4>預約您的座位</h4>
                 <form action="#" class="reservation__form">
                     <select name="persons">
-                        <option>1 Person</option>
-                        <option>2 Person</option>
-                        <option>3 Person</option>
-                        <option>4 Person</option>
-                        <option>5 Person</option>
-                        <option>6 Person</option>
-                        <option>7 Person</option>
+                        <option>1 人</option>
+                        <option>2 人</option>
+                        <option>3 人</option>
+                        <option>4 人</option>
+                        <option>5 人</option>
+                        <option>6 人</option>
+                        <option>7 人</option>
                     </select>
                     <input type="date" class="reservation__date">
                     <input type="time" class="reservation__time">
-                    <button class="btn btn-primary submit__reservation">Book Now</button>
+                    <button class="btn btn-primary submit__reservation">立即預約</button>
                 </form>
             </div>
         </div>
     </section>
 
-    <!-- FOOTER -->
+    <!-- 頁尾 -->
     <footer>
         <div class="container">
             <div class="back-to-top">
@@ -125,14 +121,13 @@
             </div>
             <div class="footer__content">
                 <div class="footer__content-about animate-top">
-                    <h4>About Bakery</h4>
+                    <h4>關於幸福烘焙坊</h4>
                     <div class="asterisk"><i class="fas fa-asterisk"></i></div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam unde accusantium sit repudiandae
-                        incidunt quod eius recusandae blanditiis voluptates consectetur?</p>
+                    <p>用新鮮食材與滿滿心意，製作每一份美味的麵包與甜點。希望透過烘焙的香氣，讓每一天都多一點溫暖與幸福。</p>
                 </div>
                 <div class="footer__content-divider animate-bottom">
                     <div class="social-media">
-                        <h4>Follow Us</h4>
+                        <h4>追蹤我們</h4>
                         <ul class="social-icons">
                             <li>
                                 <a href="#">
@@ -157,10 +152,10 @@
                         </ul>
                     </div>
                     <div class="newsletter-container">
-                        <h4>Newsletter</h4>
+                        <h4>訂閱電子報</h4>
                         <form action="" class="newsletter-form">
                             <div class="newsletter-form-box">
-                                <input type="text" class="newsletter-input" placeholder="Your email address...">
+                                <input type="text" class="newsletter-input" placeholder="請輸入您的電子郵件...">
                                 <button class="newsletter-btn" type="submit">
                                     <i class="fas fa-envelope"></i>
                                 </button>
